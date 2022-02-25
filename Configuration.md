@@ -4,6 +4,7 @@ username = MyUsername
 password =  MyPassword
 threads = 2 ;threads is the number of concurrent track downloads
 path = Z:\Music\Korean
+artist_folders = Y ; Nest album folders inside artist folders
 lyrics = T ;Accepted vaules are 'T' and 'N'
 contributions = N ;Accepted values are 'Y' and 'N'. Dictates whether artist contributions are included in batches
 
@@ -12,6 +13,7 @@ username = MyUsername
 password = MyPassword
 threads = 2 ;threads is the number of concurrent track downloads
 path = Z:\Music\Korean
+artist_folders = Y ; Nest album folders inside artist folders
 
 [Qobuz]
 email = MyUsername
