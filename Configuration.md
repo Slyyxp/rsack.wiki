@@ -14,6 +14,7 @@ password = MyPassword
 threads = 2 ;threads is the number of concurrent track downloads
 path = Z:\Music\Korean
 artist_folders = Y ; Nest album folders inside artist folders
+timed_lyrics = Y ; Y/N Indicates whether or not you want lyrics metadata to include timings
 
 [Qobuz]
 email = MyUsername
