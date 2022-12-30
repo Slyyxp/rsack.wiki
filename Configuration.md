@@ -1,20 +1,43 @@
 ```ini
 [Bugs]
-username = MyUsername
-password =  MyPassword
-threads = 2 ;threads is the number of concurrent track downloads
-path = Z:\Music\Korean
-artist_folders = Y ; Nest album folders inside artist folders
-lyrics = T ;Accepted vaules are 'T' and 'N'
-contributions = N ;Accepted values are 'Y' and 'N'. Dictates whether artist contributions are included in batches
-cover_size = 500 ; Accepted values are (75/140/200/500/1000/original)
+email = email@protonmail.com
+password =  mypassword
+threads = 2
+path = C:\Music\Korean
+timed_lyrics = true
+contributions = false
+cover_size = original
+template = \{artist}\{artist} - {title}
 
 [Genie]
-username = MyUsername
-password = MyPassword
-threads = 2 ;threads is the number of concurrent track downloads
-path = Z:\Music\Korean
-artist_folders = Y ; Nest album folders inside artist folders
-timed_lyrics = Y ; Y/N Indicates whether or not you want lyrics metadata to include timings
-contributions = N ; Accepted values are 'Y' and 'N'. Dictates whether artist contributions are included in batches
+username = username
+password = mypassword
+threads = 2
+path = C:\Music\Korean
+timed_lyrics = true
+contributions = false
+template = \{artist}\{artist} - {title}
+
+[KKBox]
+email = email@protonmail.com
+password = mypassword
+threads = 2
+path = C:\Music\KKBox
+template = \{artist}\{artist} - {title}
+
+## Template Cheat Sheet
+# {artist} : artist name	
+# {title} : album title
+# {local_title} : local album title (local to korea) 							        | Bugs.co.kr only
+# {date} : release date in yyyy.mm.dd format
+# {local_date} : date released in korea in yyyy.mm.dd format						    | Bugs.co.kr only
+# {album_id} : id of the album on webstore
+# {encrypted_album_id} : encrypted album id of the album on webstore 					| KKBox only
+# {artist_id} : id of artist on webstore
+# {encrypted_artist_id} : encrypted artist id of artist on webstore 					| KKBox only
+# {type} : release type as provided by webstore (E.G SL for Single as provided by Bugs)
+# {agency_name} : name of agency the album is released under						    | Bugs.co.kr only
+# {agency_id} : id of agency on webstore								                | Bugs.co.kr only
+# {label_name} : name of the first label listed under the album						    | Genie/Bugs only
+# {label_id} : id of label on webstore									                | Bugs.co.kr only
 ```
