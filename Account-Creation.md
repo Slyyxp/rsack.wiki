@@ -23,6 +23,6 @@ https://appleid.apple.com/account#!&page=create
 ## Domestic sign-up only.
 - You require identity verification as a Korean resident.
 
-# Qobuz
+# KKBox
 ## Free trials.
-- Simply create a free trial account and immediately cancel subscription.
+- Simply create a free trial account with a VPN enabled in the region of your choice.
